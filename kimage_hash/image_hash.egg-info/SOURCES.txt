@@ -1,0 +1,11 @@
+LICENSE
+README.md
+setup.py
+image_hash.egg-info/PKG-INFO
+image_hash.egg-info/SOURCES.txt
+image_hash.egg-info/dependency_links.txt
+image_hash.egg-info/requires.txt
+image_hash.egg-info/top_level.txt
+kimage_hash/__init__.py
+kimage_hash/hasher.py
+tests/test_hasher.py

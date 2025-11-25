@@ -1,0 +1,83 @@
+Metadata-Version: 2.4
+Name: image-hash
+Version: 0.1.0
+Summary: Generate unique SHA-256 hashes from image pixel data
+Home-page: https://github.com/yourusername/image-hash
+Author: Your Friend's Name
+Author-email: friend@example.com
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Classifier: Topic :: Multimedia :: Graphics
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: Pillow>=8.0.0
+Requires-Dist: numpy>=1.19.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# Image Hash
+
+Generate unique SHA-256 hashes from image pixel data combining both RGB and grayscale values.
+
+## Installation
+```bash
+pip install image-hash
+```
+
+Or install from source:
+```bash
+git clone https://github.com/yourusername/image-hash.git
+cd image-hash
+pip install -e .
+```
+
+## Usage
+```python
+from image_hash import image_to_sha256, get_image_info
+
+# Generate a unique hash from an image
+hash_code = image_to_sha256("photo.jpg")
+print(f"Image Hash: {hash_code}")
+
+# Get detailed image information
+info = get_image_info("photo.jpg")
+print(f"Dimensions: {info['dimensions']}")
+print(f"Hash: {info['combined_sha256']}")
+```
+
+## Features
+
+- 🎨 Combines RGB and grayscale pixel data for robust fingerprinting
+- 🔒 SHA-256 cryptographic hashing
+- 📊 Extract detailed image information
+- 🚀 Simple and intuitive API
+
+## Use Cases
+
+- **Image fingerprinting** - Create unique identifiers for images
+- **Duplicate detection** - Find identical images in large collections
+- **Integrity verification** - Verify images haven't been modified
+- **Content addressing** - Use hash as a unique reference
+
+## Requirements
+
+- Python 3.6+
+- Pillow
+- NumPy
+
+## License
+
+MIT License
